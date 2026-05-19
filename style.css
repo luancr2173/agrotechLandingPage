@@ -176,6 +176,10 @@ h3 { font-size: 1.25rem; font-weight: 700; }
   gap: 32px;
 }
 
+.logo{
+  width: 30%; 
+}
+
 .nav-logo {
   display: flex;
   align-items: center;
