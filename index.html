@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroTech Manager — Gestão Pecuária com IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <svg width="38" height="38" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M42 62 C30 40,18 20,28 8 C34 2,44 4,48 14 C52 24,46 44,42 62Z" fill="#4caf50"/>
+          <path d="M118 62 C130 40,142 20,132 8 C126 2,116 4,112 14 C108 24,114 44,118 62Z" fill="#4caf50"/>
+          <path d="M42 70 C38 58,36 50,40 42 C44 34,52 30,80 28 C108 30,116 34,120 42 C124 50,122 58,118 70 C122 80,126 98,124 114 C122 128,112 140,96 148 C88 152,84 154,80 154 C76 154,72 152,64 148 C48 140,38 128,36 114 C34 98,38 80,42 70Z" fill="#4caf50"/>
+          <ellipse cx="80" cy="136" rx="22" ry="14" fill="#2d7a32"/>
+          <ellipse cx="72" cy="137" rx="5" ry="4" fill="#1a5c22"/>
+          <ellipse cx="88" cy="137" rx="5" ry="4" fill="#1a5c22"/>
+          <ellipse cx="60" cy="90" rx="8" ry="8" fill="#1a3d2b"/>
+          <ellipse cx="100" cy="90" rx="8" ry="8" fill="#1a3d2b"/>
+          <ellipse cx="61" cy="88" rx="3" ry="3" fill="white"/>
+          <ellipse cx="101" cy="88" rx="3" ry="3" fill="white"/>
+          <line x1="38" y1="100" x2="10" y2="100" stroke="#1a5c22" stroke-width="3" stroke-linecap="round"/>
+          <line x1="10" y1="100" x2="10" y2="120" stroke="#1a5c22" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="10" cy="100" r="5" fill="#1a3d2b" stroke="#4caf50" stroke-width="2"/>
+          <circle cx="10" cy="120" r="5" fill="#1a3d2b" stroke="#4caf50" stroke-width="2"/>
+          <line x1="122" y1="100" x2="150" y2="100" stroke="#1a5c22" stroke-width="3" stroke-linecap="round"/>
+          <line x1="150" y1="100" x2="150" y2="120" stroke="#1a5c22" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="150" cy="100" r="5" fill="#1a3d2b" stroke="#4caf50" stroke-width="2"/>
+          <circle cx="150" cy="120" r="5" fill="#1a3d2b" stroke="#4caf50" stroke-width="2"/>
+          <path d="M74 32 C76 20,84 14,86 26 C84 38,76 44,74 32Z" fill="#2d9e42"/>
+        </svg>
+        <span class="nav-logo-text">AGROTECH <span>MANAGER</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features" class="nav-link">Funcionalidades</a></li>
+        <li><a href="#how-it-works" class="nav-link">Como Funciona</a></li>
+        <li><a href="#pricing" class="nav-link">Planos</a></li>
+        <li><a href="#contact" class="nav-link">Contato</a></li>
+      </ul>
+
+      <a href="#pricing" class="btn btn-primary nav-cta">Começar Grátis</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="particles" id="particles"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-badge">🌿 AgroTech do futuro, hoje</span>
+        <h1 class="hero-title">Gestão de rebanho com a precisão da IA.<br><span class="hero-title-accent">Mesmo sem internet.</span></h1>
+        <p class="hero-subtitle">Sistema híbrido offline-first com Inteligência Artificial para controle de lotes, pesagens, sanidade e tomada de decisão. Do curral ao escritório, em tempo real.</p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary btn-lg">Começar Gratuitamente</a>
+          <a href="#how-it-works" class="btn btn-outline btn-lg">Ver Como Funciona</a>
+        </div>
+        <div class="hero-trust">
+          <span>✅ Sem cartão de crédito</span>
+          <span>✅ 14 dias grátis</span>
+          <span>✅ Cancele quando quiser</span>
+        </div>
+      </div>
+
+      <div class="hero-mockup">
+        <div class="mockup-phone">
+          <div class="mockup-notch"></div>
+          <div class="mockup-screen">
+            <div class="mockup-header">
+              <span class="mockup-dot online"></span>
+              <span class="mockup-title">Dashboard</span>
+              <span class="mockup-sync">⟳ Sync</span>
+            </div>
+            <div class="mockup-stat-row">
+              <div class="mockup-stat">
+                <span class="mockup-stat-value">248</span>
+                <span class="mockup-stat-label">Animais</span>
+              </div>
+              <div class="mockup-stat">
+                <span class="mockup-stat-value">6</span>
+                <span class="mockup-stat-label">Lotes</span>
+              </div>
+            </div>
+            <div class="mockup-card">
+              <span class="mockup-card-label">GMD Médio</span>
+              <span class="mockup-card-value">1.42 kg/dia</span>
+              <div class="mockup-bar"><div class="mockup-bar-fill" style="width:71%"></div></div>
+            </div>
+            <div class="mockup-card">
+              <span class="mockup-card-label">Vacinas Pendentes</span>
+              <span class="mockup-card-value warning">3 animais</span>
+            </div>
+            <div class="mockup-ai-card">
+              <span class="mockup-ai-icon">🤖</span>
+              <span class="mockup-ai-text">AgroAssist sugere abate do Lote 3 em 12 dias</span>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-glow"></div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#0f2318"/></svg>
+    </div>
+  </section>
+
+  <!-- ===================== PROBLEMAS ===================== -->
+  <section class="problems" id="problems">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">O problema</span>
+        <h2 class="section-title">O campo merece tecnologia que funciona de verdade</h2>
+      </div>
+      <div class="problems-grid">
+        <div class="problem-card fade-in">
+          <div class="problem-icon">📊</div>
+          <h3>Dados imprecisos</h3>
+          <p>Uma pesagem errada ou data inválida destrói o cálculo do GMD e o custo real da arroba — seu lucro some sem você perceber.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <div class="problem-icon">📚</div>
+          <h3>Sistemas complexos</h3>
+          <p>Concorrentes como o TGC exigem até uma semana de treinamento. Apenas especialistas conseguem operar — o campo fica dependente.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <div class="problem-icon">📶</div>
+          <h3>Dependência de internet</h3>
+          <p>Fazenda sem sinal significa sistema parado. Registros perdidos, dados desatualizados e decisões baseadas em informações erradas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FUNCIONALIDADES ===================== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Solução</span>
+        <h2 class="section-title">Tudo que sua propriedade precisa, em um só lugar</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card fade-in">
+          <div class="feature-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 3L29 10V22L16 29L3 22V10L16 3Z" stroke="#4caf50" stroke-width="2" fill="none"/><path d="M16 3V29M3 10L29 10M3 22L29 22" stroke="#4caf50" stroke-width="1.5" stroke-dasharray="3 2"/><circle cx="16" cy="16" r="3" fill="#4caf50"/></svg>
+          </div>
+          <h3>Dados Blindados</h3>
+          <p>Validação automática via Pydantic V2 impede registros impossíveis — datas futuras, pesos inválidos, sequências ilógicas. Seu GMD e custo da arroba sempre confiáveis.</p>
+          <span class="feature-tag">Pydantic V2</span>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="24" height="18" rx="3" stroke="#4caf50" stroke-width="2"/><path d="M10 8V6a6 6 0 0112 0v2" stroke="#4caf50" stroke-width="2"/><circle cx="16" cy="17" r="3" fill="#4caf50"/><line x1="16" y1="20" x2="16" y2="23" stroke="#4caf50" stroke-width="2"/></svg>
+          </div>
+          <h3>100% Offline</h3>
+          <p>SQLite local processa tudo no campo sem depender de sinal. Sincronização automática com Supabase assim que a internet estiver disponível. Zero perda de dados.</p>
+          <span class="feature-tag">SQLite + Supabase</span>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="10" stroke="#4caf50" stroke-width="2"/><path d="M12 16l3 3 5-5" stroke="#4caf50" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2" fill="#4caf50"/><circle cx="26" cy="16" r="2" fill="#4caf50"/><circle cx="16" cy="26" r="2" fill="#4caf50"/><circle cx="6" cy="16" r="2" fill="#4caf50"/></svg>
+          </div>
+          <h3>AgroAssist IA</h3>
+          <p>Consultor inteligente que analisa GMD, histórico sanitário e custos para sugerir o momento ideal de abate, dieta de menor custo e alertas de manejo preventivo.</p>
+          <span class="feature-tag">IA Generativa</span>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="6" y="4" width="14" height="24" rx="3" stroke="#4caf50" stroke-width="2"/><rect x="8" y="7" width="10" height="8" rx="1" fill="#4caf50" opacity="0.3"/><line x1="8" y1="19" x2="18" y2="19" stroke="#4caf50" stroke-width="1.5"/><line x1="8" y1="22" x2="15" y2="22" stroke="#4caf50" stroke-width="1.5"/><path d="M22 18l6-6-6-6" stroke="#4caf50" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Interface Intuitiva</h3>
+          <p>Desenvolvida para quem está no campo, não para técnicos de TI. Qualquer peão ou gestor opera sem treinamento. Do curral ao escritório, todos alimentam o sistema.</p>
+          <span class="feature-tag">UX Simplificado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMO FUNCIONA ===================== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Processo</span>
+        <h2 class="section-title">Do curral à decisão em 4 passos</h2>
+      </div>
+      <div class="steps-container">
+        <div class="steps-line"></div>
+        <div class="step fade-in">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Cadastre o rebanho</h3>
+            <p>Registre animais, lotes e propriedade em minutos. Importe dados de planilhas ou comece do zero.</p>
+          </div>
+        </div>
+        <div class="step fade-in">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Registre no campo</h3>
+            <p>Pesagens, vacinas e manejos pelo celular, sem internet. Leia o brinco e lance o medicamento simultaneamente.</p>
+          </div>
+        </div>
+        <div class="step fade-in">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>IA analisa os dados</h3>
+            <p>AgroAssist processa GMD, custos reais por animal, histórico sanitário e tendências produtivas automaticamente.</p>
+          </div>
+        </div>
+        <div class="step fade-in">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Tome decisões certeiras</h3>
+            <p>Abate no momento ideal, dieta de menor custo-benefício, alertas de vacina antecipados. Zero desperdício.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMPARATIVO ===================== -->
+  <section class="comparison" id="comparison">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Comparativo</span>
+        <h2 class="section-title">Por que o AgroTech Manager?</h2>
+      </div>
+      <div class="table-wrapper fade-in">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Recurso</th>
+              <th>JetBov</th>
+              <th>TGC</th>
+              <th class="highlight-col">AgroTech Manager</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Plano Gratuito</td>
+              <td><span class="no">✕</span></td>
+              <td><span class="no">✕</span></td>
+              <td class="highlight-col"><span class="yes">✓</span></td>
+            </tr>
+            <tr>
+              <td>Modo Offline Completo</td>
+              <td><span class="no">✕</span></td>
+              <td><span class="no">✕</span></td>
+              <td class="highlight-col"><span class="yes">✓</span></td>
+            </tr>
+            <tr>
+              <td>IA Integrada</td>
+              <td><span class="no">✕</span></td>
+              <td><span class="no">✕</span></td>
+              <td class="highlight-col"><span class="yes">✓</span></td>
+            </tr>
+            <tr>
+              <td>Alta Usabilidade</td>
+              <td><span class="partial">~</span></td>
+              <td><span class="no">✕</span></td>
+              <td class="highlight-col"><span class="yes">✓</span></td>
+            </tr>
+            <tr>
+              <td>Validação de Dados</td>
+              <td><span class="no">✕</span></td>
+              <td><span class="partial">~</span></td>
+              <td class="highlight-col"><span class="yes">✓</span></td>
+            </tr>
+            <tr>
+              <td>Suporte 24h</td>
+              <td><span class="no">✕</span></td>
+              <td><span class="yes">✓</span></td>
+              <td class="highlight-col"><span class="yes">✓</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NÚMEROS ===================== -->
+  <section class="numbers">
+    <div class="container">
+      <div class="numbers-grid">
+        <div class="number-item fade-in">
+          <span class="number-value" data-target="234">0</span><span class="number-suffix">M+</span>
+          <span class="number-label">cabeças de gado no Brasil</span>
+        </div>
+        <div class="number-item fade-in">
+          <span class="number-value" data-target="80">0</span><span class="number-suffix">%</span>
+          <span class="number-label">dos produtores ainda usam planilhas</span>
+        </div>
+        <div class="number-item fade-in">
+          <span class="number-value" data-target="987">0</span><span class="number-suffix">Bi</span>
+          <span class="number-label">movimentados pelo setor em 2024</span>
+        </div>
+        <div class="number-item fade-in">
+          <span class="number-value" data-target="2500000">0</span><span class="number-suffix">+</span>
+          <span class="number-label">propriedades rurais no país</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PLANOS ===================== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Planos</span>
+        <h2 class="section-title">Comece grátis, escale quando quiser</h2>
+        <p class="section-subtitle">Sem contrato, sem surpresa. Cancele quando quiser.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card fade-in">
+          <div class="pricing-header">
+            <h3>Gratuito</h3>
+            <div class="pricing-price"><span class="price-currency">R$</span><span class="price-value">0</span><span class="price-period">/mês</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Até 50 animais</li>
+            <li>✓ Controle básico de rebanho</li>
+            <li>✓ Calendário de vacinas</li>
+            <li>✓ Acesso mobile e web</li>
+            <li class="disabled">✗ AgroAssist IA</li>
+            <li class="disabled">✗ Relatórios avançados</li>
+            <li class="disabled">✗ Sync em nuvem</li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-full">Começar Grátis</a>
+          <span class="pricing-note">Sem cartão de crédito</span>
+        </div>
+
+        <div class="pricing-card featured fade-in">
+          <div class="pricing-badge">⭐ Mais Popular</div>
+          <div class="pricing-header">
+            <h3>Pro</h3>
+            <div class="pricing-price"><span class="price-currency">R$</span><span class="price-value">89</span><span class="price-period">/mês</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Animais ilimitados</li>
+            <li>✓ AgroAssist IA completo</li>
+            <li>✓ Relatórios GMD e custo</li>
+            <li>✓ Sync automático Supabase</li>
+            <li>✓ Modo offline total</li>
+            <li>✓ Suporte 24h</li>
+            <li>✓ Multi-usuário (até 5)</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-full">Assinar Pro</a>
+          <span class="pricing-note">14 dias grátis, sem compromisso</span>
+        </div>
+
+        <div class="pricing-card fade-in">
+          <div class="pricing-header">
+            <h3>Enterprise</h3>
+            <div class="pricing-price"><span class="price-value enterprise">Sob consulta</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Multi-fazenda</li>
+            <li>✓ API dedicada</li>
+            <li>✓ Onboarding personalizado</li>
+            <li>✓ SLA garantido</li>
+            <li>✓ Usuários ilimitados</li>
+            <li>✓ Relatórios customizados</li>
+            <li>✓ Gerente de conta dedicado</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full">Falar com Vendas</a>
+          <span class="pricing-note">Para grandes operações</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA FINAL ===================== -->
+  <section class="cta-final">
+    <div class="container">
+      <div class="cta-content fade-in">
+        <h2>Pare de perder dinheiro com dados imprecisos</h2>
+        <p>Junte-se a produtores rurais que já modernizaram a gestão do rebanho. Teste gratuito por 14 dias, sem cartão de crédito.</p>
+        <a href="#pricing" class="btn btn-primary btn-xl">Começar Gratuitamente Agora</a>
+        <div class="cta-trust">
+          <span>🔒 Dados seguros</span>
+          <span>📱 Funciona offline</span>
+          <span>🤖 IA incluída no Pro</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg width="32" height="32" viewBox="0 0 160 160" fill="none"><path d="M42 62 C30 40,18 20,28 8 C34 2,44 4,48 14 C52 24,46 44,42 62Z" fill="#4caf50"/><path d="M118 62 C130 40,142 20,132 8 C126 2,116 4,112 14 C108 24,114 44,118 62Z" fill="#4caf50"/><path d="M42 70 C38 58,36 50,40 42 C44 34,52 30,80 28 C108 30,116 34,120 42 C124 50,122 58,118 70 C122 80,126 98,124 114 C122 128,112 140,96 148 C88 152,84 154,80 154 C76 154,72 152,64 148 C48 140,38 128,36 114 C34 98,38 80,42 70Z" fill="#4caf50"/><ellipse cx="80" cy="136" rx="22" ry="14" fill="#2d7a32"/></svg>
+            <span>AGROTECH MANAGER</span>
+          </div>
+          <p>Gestão pecuária inteligente para o produtor rural brasileiro. Offline-first, com IA e sem complicação.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Produto</h4>
+          <ul>
+            <li><a href="#features">Funcionalidades</a></li>
+            <li><a href="#how-it-works">Como Funciona</a></li>
+            <li><a href="#pricing">Planos</a></li>
+            <li><a href="#comparison">Comparativo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#">Sobre nós</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Parceiros</a></li>
+            <li><a href="#">Carreiras</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Suporte</h4>
+          <ul>
+            <li><a href="#">Central de Ajuda</a></li>
+            <li><a href="#">Documentação</a></li>
+            <li><a href="#">Contato</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AgroTech Manager — Desenvolvido no curso de ADS · <strong>UDF Centro Universitário</strong></p>
+        <p class="footer-team">Equipe: David Alves · Gabriel Rodrigues · Luan Carvalho · Yuri Dutra</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
